@@ -4,7 +4,7 @@ A modern, responsive landing page for **MyBike** — an electric bike brand show
 
 ## Live Preview
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-4CAF50?style=for-the-badge&logo=googlechrome&logoColor=white)]()
+[![Live Demo](https://img.shields.io/badge/Live_Demo-4CAF50?style=for-the-badge&logo=googlechrome&logoColor=white)](https://nazr-kundys.github.io/mybike-landing/)
 
 ## Design Reference
 
